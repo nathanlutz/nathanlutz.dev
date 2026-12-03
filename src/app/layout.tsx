@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Nathan Lutz",
     description: "Software Engineer at Microsoft working on AI, search, and evaluation systems.",
-    creator: "@NathanLutz20520",
+    creator: "@naathaanz",
   },
   robots: {
     index: true,
